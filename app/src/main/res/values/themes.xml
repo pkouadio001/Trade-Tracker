@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TradeTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.TradeTracker" parent="Base.Theme.TradeTracker">
+
+
+    </style>
+
+    //Splashscreen Animation
+    <style name="Theme.MyApp.Splash" parent="Theme.SplashScreen">
+        <!-- App icon that will be shown -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/avd_logo</item>
+        <!-- Background color -->
+        <item name="windowSplashScreenBackground">@color/blue</item>
+        <!-- Optional: duration for keeping splash visible -->
+        <!-- Fallback theme after splash -->
+        <item name="postSplashScreenTheme">@style/Theme.TradeTracker</item>
+    </style>
+
+
+</resources>
